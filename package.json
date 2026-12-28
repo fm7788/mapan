@@ -1,0 +1,13 @@
+{
+  "name": "aisou-cloud",
+  "version": "2.0.0",
+  "private": true,
+  "description": "爱搜云盘 · 真实文件上传下载与取件码提取系统（Node.js 零依赖）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
